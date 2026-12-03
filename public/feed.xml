@@ -6,9 +6,17 @@
     <link>https://microsoft.github.io/CopilotAnalyticsLabs/</link>
     <description>Release notes for new Copilot Analytics Labs templates, sample code, research, playbooks, and important fixes.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Sep 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:00:00 GMT</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://microsoft.github.io/CopilotAnalyticsLabs/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cowork Super User Report: See who drives Cowork spend and what power users do differently</title>
+      <link>https://github.com/microsoft/CoworkSuperUser</link>
+      <description>[Added] Cowork Super User Report joins the template library with a Power BI template for Viva Insights Cowork exports. Analyze credit concentration, power-user task patterns, growth drivers, team momentum, value modeling, and scheduled automations, with a synthetic sample dataset included.</description>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="false">copilot-analytics-labs:2026-12-03-cowork-super-user</guid>
+      <category>Added</category>
+    </item>
     <item>
       <title>Copilot Analytics Labs: Subscribe to Copilot Analytics Labs updates by RSS</title>
       <link>https://microsoft.github.io/CopilotAnalyticsLabs/#/updates</link>
