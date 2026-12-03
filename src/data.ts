@@ -264,6 +264,19 @@ export const templates: TemplateItem[] = [
     collections: ["AI Business Value"],
   },
   {
+    id: "cowork-super-user",
+    title: "Cowork Super User Report",
+    description:
+      "See who drives your Cowork credits, what power users do differently, whether growth comes from more tasks or heavier ones, and which scheduled automations to rethink. A Power BI template for Viva Insights Cowork exports with a synthetic sample dataset.",
+    url: "https://github.com/microsoft/CoworkSuperUser",
+    icon: PeopleStar24Regular,
+    image: `${base}images/card-cowork-super-user.gif`,
+    addedOn: "2026-12-03",
+    type: "Copilot",
+    impact: ["Org wide", "Team"],
+    collections: ["AI Business Value"],
+  },
+  {
     id: "superuser-impact",
     title: "SuperUser Impact Report",
     description:

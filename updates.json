@@ -6,6 +6,15 @@
   },
   "updates": [
     {
+      "id": "2026-12-03-cowork-super-user",
+      "date": "2026-12-03",
+      "tool": "Cowork Super User Report",
+      "link": "https://github.com/microsoft/CoworkSuperUser",
+      "tags": ["Added"],
+      "title": "See who drives Cowork spend and what power users do differently",
+      "summary": "Cowork Super User Report joins the template library with a Power BI template for Viva Insights Cowork exports. Analyze credit concentration, power-user task patterns, growth drivers, team momentum, value modeling, and scheduled automations, with a synthetic sample dataset included."
+    },
+    {
       "id": "2026-09-29-update-feed",
       "date": "2026-09-29",
       "tool": "Copilot Analytics Labs",
